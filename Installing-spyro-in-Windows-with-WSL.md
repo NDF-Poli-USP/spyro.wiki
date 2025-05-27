@@ -109,7 +109,9 @@ pip3 install --no-dependencies git+https://github.com/NDF-Poli-USP/SeismicMesh.g
     - Because C: is mounted at /mnt/c, build systems can mistakenly pick up libraries which are installed on Windows. For example it has been observed both on Ubuntu 16.04 and 18.04 (using WSL) that having Anaconda for Python installed at C: can break firedrake-install, as documented in [this issue](https://github.com/firedrakeproject/firedrake/issues/1333). While a more elegant solution may exist, it works well to unmount /mnt/c/ before installing Firedrake, and mounting it again afterward:
         ```
         sudo umount /mnt/c
-        
+        ```
+        Follow previous instructions
+        ```        
         sudo mount -t drvfs 'C:\' /mnt/c -o metadata
         ```
     - Editing Linux files from Windows is not recommended.
