@@ -110,8 +110,6 @@ pip3 install --no-dependencies git+https://github.com/NDF-Poli-USP/SeismicMesh.g
         ```
         sudo umount /mnt/c
         
-        python3 firedrake-install
-        
         sudo mount -t drvfs 'C:\' /mnt/c -o metadata
         ```
     - Editing Linux files from Windows is not recommended.
