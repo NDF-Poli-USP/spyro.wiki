@@ -128,3 +128,6 @@ pip3 install --no-dependencies git+https://github.com/NDF-Poli-USP/SeismicMesh.g
             also disable copy and paste.
           - From Properties you can also change text size/font, and 
             other things
+
+
+Thanks to Connor Ward
