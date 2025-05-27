@@ -1,7 +1,7 @@
 We recommend either using WSL and/or Docker containers.
 
 WSL based spyro installation:
-This section is based on the [Firedrake WSL installation](https://github.com/firedrakeproject/firedrake/wiki/Installing-on-Windows-Subsystem-for-Linux) and on the general [Firedrake installation instructions](https://www.firedrakeproject.org/install.html).
+This section is mostly copied over from the [Firedrake WSL installation](https://github.com/firedrakeproject/firedrake/wiki/Installing-on-Windows-Subsystem-for-Linux) and on the general [Firedrake installation instructions](https://www.firedrakeproject.org/install.html).
 1. Follow the [instructions here](https://docs.microsoft.com/en-us/windows/wsl/install-win10) to install Ubuntu Linux on your Windows 10 machine using the Windows Subsystem for Linux (WSL) or the equivalent instructions for your Windows version.
 2. Ensure your Ubuntu installation is up to date.
    
