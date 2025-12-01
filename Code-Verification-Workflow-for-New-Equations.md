@@ -109,7 +109,7 @@ Suggested codes: SPECFEM (should yield similar results our quad/hexa meshes) and
 
 ## **5. PR Verification Checklist**
 
-All new physics modules must include:
+All new physics modules should include something similar to:
 
 * [ ] **MMS verification** with convergence plots
 * [ ] **Time-integration error decay test** (temporal convergence)
