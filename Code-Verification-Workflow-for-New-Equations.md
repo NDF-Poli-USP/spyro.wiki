@@ -117,3 +117,48 @@ All new physics modules should include something similar to:
 * [ ] **Cross-verification with an external solver**
 * [ ] Automated pytest tests
 * [ ] Updated readme documentation
+
+---
+
+# Example: acoustic wave implementation
+
+---
+
+## **1. Method of Manufactured Solutions (MMS)**
+
+This section is based on the Thesis "Development of software for modeling and inversion of the wave equation using high-order finite element methods." that can be found at https://www.teses.usp.br/teses/disponiveis/3/3150/tde-06032025-083245/en.php If you want a closer look at the equations and results please look at the link.
+
+We use a case of heterogeneous velocity but with a time-dependent source that is also applied to the whole domain. The heterogenous velocity model used is shown below, with c =1 + sin(π − x_1) sin(π x_2).
+
+<img width="1762" height="1246" alt="Captura de tela 2025-12-01 144706" src="https://github.com/user-attachments/assets/96363cbd-e956-40bc-b973-a794713c61d3" />
+
+Using Dirichlet boundary conditions and the analytical solution of ua(x,t) = x_1 (x_1 + 1) x_2 (x_2 − 1) t, we calculate the source as f =2t(−x_1^2 −x_1 −x_2^2 +x_2).
+
+Test runs in CI:https://github.com/NDF-Poli-USP/spyro/blob/main/tests/on_one_core/test_MMS.py
+
+---
+
+## **2. Homogeneous Point-Source Verification (Analytical Comparison)**
+
+This section is based on the Thesis "Development of software for modeling and inversion of the wave equation using high-order finite element methods." that can be found at https://www.teses.usp.br/teses/disponiveis/3/3150/tde-06032025-083245/en.php If you want a closer look at the equations and results please look at the link.
+
+The analytical solution of a 2D ricker propagation was obtained from Watanabe (2015) and Louboutin (2020). 
+
+Analytical solution calculation code at: https://github.com/NDF-Poli-USP/spyro/blob/main/spyro/utils/analytical_solution_nodal.py
+
+Test results only in thesis, because of computational runtime. However, a reduced version of these tests for the time integration scheme runs in the CI at:https://github.com/NDF-Poli-USP/spyro/blob/main/tests/on_one_core/test_time_convergence.py
+
+---
+
+## **3. Cross-Verification With External Software**
+
+---
+
+We used to have a devito-based numerical solution at receiver locations saved at the input_files folder in the test suite. We should add them back in the future.
+
+## **4. Time-Integration Scheme Verification (Error Decay in Time)**
+---
+Reduced version of these tests for the time integration scheme runs in the CI at:https://github.com/NDF-Poli-USP/spyro/blob/main/tests/on_one_core/test_time_convergence.py
+
+From thesis:
+<img width="1788" height="1270" alt="Captura de tela 2025-12-01 145916" src="https://github.com/user-attachments/assets/0f7cd2a0-cd87-47ea-9aa2-b6efe62f05bc" />
